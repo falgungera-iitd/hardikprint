@@ -1,0 +1,29 @@
+Colors
+Primary:
+#E40F0A
+Accent:
+#E40F0A
+Background:
+#FFFFFF
+Text Primary:
+#222222
+Link:
+#1164A9
+Fonts
+Proxima Nova(body)
+Proxima Nova Extrabold(heading)
+Typography
+primary: Proxima Nova
+heading: Proxima Nova Extrabold
+h1: 50px
+h2: 36px
+body: 18px
+Spacing
+Base Unit:
+4
+Border Radius:
+0px
+Personality
+Tone: professional
+Energy: medium
+Audience: entrepreneurs and small business owners
